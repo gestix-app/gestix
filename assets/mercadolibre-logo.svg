@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 447 447" role="img" aria-labelledby="title desc">
+<title id="title">Mercado Libre</title><desc id="desc">Emblema ovalado amarillo y blanco con un apretón de manos azul oscuro</desc>
+<defs><clipPath id="oval"><ellipse cx="223.5" cy="223.5" rx="187" ry="129"/></clipPath></defs>
+<g clip-path="url(#oval)">
+<rect width="447" height="447" fill="#ffdc00"/>
+<path d="M18 180 65 139 118 99 168 122 202 111 236 105 278 120 322 126 378 102 430 143 447 183 447 223 381 249 331 233 291 207 257 177 229 160 204 164 176 190 151 205 122 194 77 214 18 198Z" fill="#fff" stroke="#2d3277" stroke-width="7" stroke-linejoin="round"/>
+<path d="M53 139 112 103 166 124 190 128M279 121 321 126 379 101 424 139" fill="none" stroke="#2d3277" stroke-width="7" stroke-linecap="round"/>
+<path d="M169 179 195 151Q224 123 253 145L324 203Q343 218 328 237L317 248Q303 262 286 250L275 263Q260 278 243 266L232 277Q217 289 201 275L189 278Q172 281 164 263L151 263Q135 261 133 244L126 244Q108 241 109 223Q110 207 126 202Q142 198 152 211L159 199Z" fill="#fff" stroke="#2d3277" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m276 228 34 35M258 246l27 29M238 261l19 19M153 212q-11-10-23-5-14 7-10 22 4 15 19 14M176 218q-12-11-24-3-12 8-7 22 5 14 19 12M195 235q-11-11-23-3-12 8-6 22 6 13 19 10M211 253q-10-10-20-3-10 8-5 19 6 12 17 9" fill="none" stroke="#2d3277" stroke-width="7" stroke-linecap="round"/>
+</g>
+<ellipse cx="223.5" cy="223.5" rx="187" ry="129" fill="none" stroke="#2d3277" stroke-width="8"/>
+</svg>
