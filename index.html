@@ -264,7 +264,12 @@
 @media(max-width:900px){.start-photo-grid{grid-template-columns:1fr 32px 1fr;gap:12px}.start-photo-grid .start-photo-card:nth-of-type(3){grid-column:1}.start-photo-grid .start-photo-card:nth-of-type(5){grid-column:3}.start-photo-grid .start-photo-arrow:nth-of-type(4){display:none}.start-photo-image{height:220px}}
 @media(max-width:620px){.start-photo-heading{margin-bottom:25px}.start-photo-heading h2{font-size:38px}.start-photo-grid{grid-template-columns:1fr;gap:14px}.start-photo-grid .start-photo-card:nth-of-type(3),.start-photo-grid .start-photo-card:nth-of-type(5){grid-column:auto}.start-photo-arrow{display:none!important}.start-photo-image{height:210px}.start-photo-copy{min-height:0;padding:16px 17px 18px}.start-photo-actions{flex-direction:column;gap:11px;margin-top:24px}.start-photo-primary,.start-photo-secondary{width:100%;min-height:56px;font-size:16px}.start-photo-trust{flex-direction:column;gap:8px;margin-top:20px;font-size:13px}.start-photo-trust i{width:40px;height:1px}}
 @media(prefers-reduced-motion:reduce){.start-photo-card,.start-photo-primary,.start-photo-secondary{transition:none}}
-</style><style id="gestix-start-photo-tablet-fix">@media(min-width:621px) and (max-width:900px){.start-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.start-photo-grid .start-photo-arrow{display:none}.start-photo-image{height:220px}}</style></head><body><header class="site-header">
+</style><style id="gestix-start-photo-tablet-fix">@media(min-width:621px) and (max-width:900px){.start-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.start-photo-grid .start-photo-arrow{display:none}.start-photo-image{height:220px}}</style><style id="gestix-start-photo-number-alignment">
+/* Los números ya forman parte de las imágenes; quitamos la segunda capa que los desplazaba */
+.start-photo-number{display:none!important}
+.start-photo-image{position:relative;isolation:isolate}
+.start-photo-image img{position:relative;z-index:0;object-fit:cover;object-position:center top}
+</style></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix"></a>
     <button class="menu" type="button" aria-label="Abrir menú" aria-expanded="false" onclick="const n=document.querySelector('.navlinks');const open=n.classList.toggle('show');this.setAttribute('aria-expanded',String(open));">☰</button>
@@ -408,17 +413,17 @@
     </div>
     <div class="start-photo-grid">
       <article class="start-photo-card">
-        <div class="start-photo-image"><img src="https://res-prod.buzzy.now/file-service/d8430b3d-53d1-330e-b1c2-b04d10727f80" alt="Comerciante creando su cuenta de Gestix desde una notebook" loading="lazy" decoding="async"><span class="start-photo-number">01</span></div>
+        <div class="start-photo-image"><img src="https://res-prod.buzzy.now/file-service/d8430b3d-53d1-330e-b1c2-b04d10727f80" alt="Comerciante creando su cuenta de Gestix desde una notebook" loading="lazy" decoding="async"></div>
         <div class="start-photo-copy"><h3>Creá tu cuenta</h3><p>Registrate online con tu correo y conocé la plataforma.</p></div>
       </article>
       <div class="start-photo-arrow" aria-hidden="true">→</div>
       <article class="start-photo-card">
-        <div class="start-photo-image"><img src="https://res-prod.buzzy.now/file-service/83e421f8-2edb-36ad-b799-110c5e8b153b" alt="Puesto de venta de un comercio organizado con Gestix" loading="lazy" decoding="async"><span class="start-photo-number">02</span></div>
+        <div class="start-photo-image"><img src="https://res-prod.buzzy.now/file-service/83e421f8-2edb-36ad-b799-110c5e8b153b" alt="Puesto de venta de un comercio organizado con Gestix" loading="lazy" decoding="async"></div>
         <div class="start-photo-copy"><h3>Organizá tu comercio</h3><p>Cargá tus productos y prepará ventas, stock, caja y usuarios según tu operación.</p></div>
       </article>
       <div class="start-photo-arrow" aria-hidden="true">→</div>
       <article class="start-photo-card">
-        <div class="start-photo-image"><img src="https://res-prod.buzzy.now/file-service/f642ba91-d8aa-3f73-9ca3-bf760aa8900d" alt="Notebook con indicadores de crecimiento y análisis de un negocio" loading="lazy" decoding="async"><span class="start-photo-number">03</span></div>
+        <div class="start-photo-image"><img src="https://res-prod.buzzy.now/file-service/f642ba91-d8aa-3f73-9ca3-bf760aa8900d" alt="Notebook con indicadores de crecimiento y análisis de un negocio" loading="lazy" decoding="async"></div>
         <div class="start-photo-copy"><h3>Elegí cómo crecer</h3><p>Compará los planes y elegí las funciones que necesitás para tu negocio.</p></div>
       </article>
     </div>
