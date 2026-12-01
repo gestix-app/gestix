@@ -184,6 +184,13 @@
 @media(max-width:1000px){.cap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cap-grid .cap-card{min-height:210px}}
 @media(max-width:620px){.capabilities-heading{margin-bottom:30px}.capabilities-heading h2{font-size:38px}.capabilities-heading p{font-size:15px}.cap-grid{grid-template-columns:1fr;gap:12px}.cap-grid .cap-card{min-height:0;padding:19px}.cap-card-top{margin-bottom:13px}.cap-icon{width:43px;height:43px}.cap-grid .cap-card p{min-height:0}.cap-tags{margin-top:12px}.cap-bottom-note{align-items:flex-start;padding:13px;font-size:12px;text-align:left}}
 @media(prefers-reduced-motion:reduce){.cap-grid .cap-card{transition:none}}
+</style><style id="gestix-capabilities-tag-fix">
+/* Evita que la regla antigua .cap-grid span convierta las etiquetas en círculos de 30px */
+.cap-grid .cap-card{display:flex;flex-direction:column}
+.cap-grid .cap-card .cap-tags{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:auto;padding-top:16px}
+.cap-grid .cap-card .cap-tags span{display:inline-flex;align-items:center;justify-content:center;place-items:initial;flex:0 0 auto;width:auto;height:auto;min-width:0;min-height:0;padding:6px 10px;border:1px solid #294a69;border-radius:999px;background:#0a1b2e;color:#b7d9f7;font-size:10px;line-height:1.25;font-weight:700;white-space:nowrap;overflow:visible}
+.cap-grid .cap-card .cap-tags span:before{content:none}
+@media(max-width:620px){.cap-grid .cap-card .cap-tags{padding-top:13px}.cap-grid .cap-card .cap-tags span{font-size:10px}}
 </style></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix"></a>
