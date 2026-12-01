@@ -106,6 +106,61 @@
 </style><style id="gestix-conversion-accessibility">a:focus-visible,button:focus-visible{outline:3px solid #55d8ff;outline-offset:3px}.faq-grid article>button{cursor:pointer}.faq-grid article>button span{transition:transform .2s}.faq-grid article.open>button span{transform:rotate(45deg)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}</style><style id="gestix-plans-layout-final">
 .plans-refined{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.plans-refined{grid-template-columns:1fr;max-width:620px;margin-left:auto;margin-right:auto}.plans-refined .plan-profesional{order:-1}}
+</style><style id="gestix-overview-redesign">
+.gestix-overview{position:relative;overflow:hidden;background:radial-gradient(ellipse at 4% 55%,#174b9a55,transparent 37%),radial-gradient(ellipse at 100% 15%,#123f9c55,transparent 32%),linear-gradient(180deg,#0b1a2d,#08172b 60%,#0b1a2d)}
+.gestix-overview:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 0 47%,#123f8a12 47% 70%,transparent 70%)}
+.gestix-overview>.wrap{position:relative;z-index:1}
+.overview-heading{max-width:1000px;margin-bottom:52px}
+.overview-heading .eyebrow{font-size:11px;letter-spacing:.16em}
+.overview-heading h2{font-size:clamp(38px,5.3vw,66px);line-height:1.02;letter-spacing:-.055em}
+.overview-accent{color:#43b9ff;text-shadow:0 8px 35px #1688e455}
+.overview-heading p{font-size:clamp(16px,1.6vw,20px);color:#c0d2e8}
+.overview-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);gap:clamp(28px,5vw,66px);align-items:center}
+.overview-laptop{min-width:0;position:relative;padding:0 2.5% 18px}
+.laptop-screen{position:relative;padding:12px;border:2px solid #8aa8c8;border-bottom:5px solid #344f70;border-radius:22px 22px 12px 12px;background:linear-gradient(145deg,#020914,#0b1729);box-shadow:0 0 0 1px #d5e8ff35,0 24px 65px #0009,0 0 45px #0879f044}
+.dashboard-app{min-height:350px;display:grid;grid-template-columns:155px minmax(0,1fr);overflow:hidden;border-radius:12px;background:#071326}
+.dashboard-sidebar{padding:15px 10px;background:linear-gradient(180deg,#0c1c33,#091426);border-right:1px solid #1a3452}
+.dashboard-brand{display:flex;align-items:center;gap:7px;padding:2px 5px 18px;color:#f6f9ff;font-size:17px;font-weight:900}
+.brand-g,.dashboard-avatar{width:23px;height:23px;display:grid;place-items:center;border-radius:50%;background:#0879ed;color:white;font-size:13px;font-weight:900}
+.dashboard-nav{display:flex;align-items:center;gap:9px;padding:8px 8px;margin:3px 0;border-radius:7px;color:#c4d2e4;font-size:10px;white-space:nowrap}
+.dashboard-nav span{width:13px;text-align:center;color:#a8c3e4;font-size:13px}
+.dashboard-nav.active{background:#1169db;color:white;font-weight:800}
+.dashboard-content{min-width:0;padding:14px;background:linear-gradient(145deg,#0b1b31,#081427)}
+.dashboard-topbar{height:27px;display:flex;justify-content:flex-end;align-items:center;gap:12px;color:#c4d6ec;font-size:9px}
+.dashboard-topbar>span:first-child{padding:6px 10px;border-radius:7px;background:#142a47}
+.dashboard-avatar{width:22px;height:22px}
+.dashboard-title{margin:9px 0 13px;color:#f6f9ff;font-size:17px;font-weight:900}
+.dashboard-title small{display:block;margin-top:2px;color:#7890ad;font-size:9px;font-weight:500}
+.dashboard-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dashboard-kpi{min-width:0;padding:11px 9px;border:1px solid #1c3b5b;border-radius:10px;background:linear-gradient(145deg,#102b49,#0d2038)}
+.dashboard-kpi small,.dashboard-kpi em{display:block;color:#92a9c5;font-size:8px;font-style:normal}
+.dashboard-kpi strong{display:block;margin:5px 0;color:#fff;font-size:clamp(11px,1.2vw,17px);white-space:nowrap}
+.dashboard-kpi em{color:#4fddb0;font-size:7px}
+.kpi-sales{background:linear-gradient(145deg,#0b3c42,#102d43);border-color:#14665f}
+.dashboard-lower{display:grid;grid-template-columns:1.35fr .85fr;gap:9px;margin-top:10px}
+.dashboard-chart-card,.dashboard-payments{min-width:0;padding:12px;border:1px solid #1c3b5b;border-radius:10px;background:#0c1d33}
+.dashboard-chart-card>b,.dashboard-payments>b{display:block;color:#e4efff;font-size:10px}
+.dashboard-chart-bars{height:105px;display:flex;align-items:end;gap:7px;margin-top:10px;padding:5px 4px 0;border-bottom:1px solid #29425d}
+.dashboard-chart-bars i{flex:1;min-width:0;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#28b5ff,#1260df);box-shadow:0 0 12px #1688e455}
+.chart-days{display:flex;justify-content:space-between;color:#8098b6;font-size:7px;padding-top:6px}
+.payment-donut{width:82px;height:82px;margin:12px auto 8px;border-radius:50%;background:conic-gradient(#17c7e8 0 34%,#5855ec 34% 67%,#1878e9 67% 100%);position:relative}
+.payment-donut:after{content:"";position:absolute;inset:15px;border-radius:50%;background:#0c1d33}
+.payment-legend{display:grid;gap:4px;color:#9eb5d0;font-size:7px}
+.payment-legend span:first-child{color:#22c6e8}.payment-legend span:nth-child(2){color:#7b79ff}.payment-legend span:nth-child(3){color:#4799ff}
+.laptop-base{height:12px;margin:0 -4%;border-radius:0 0 45% 45%;background:linear-gradient(180deg,#a9c4df,#506d8c 48%,#263e5c 70%,#8aa6c2);box-shadow:0 9px 15px #0007}
+.laptop-base span{display:block;width:18%;height:5px;margin:auto;border-radius:0 0 8px 8px;background:linear-gradient(180deg,#263e5c,#7894b3)}
+.laptop-shadow{height:15px;margin:5px 8% 0;border-radius:50%;background:#0008;filter:blur(9px)}
+.overview-benefits{display:grid;gap:23px}
+.overview-benefit{display:grid;grid-template-columns:66px minmax(0,1fr);gap:19px;align-items:center}
+.benefit-icon{width:66px;height:66px;display:grid;place-items:center;border:1px solid #087fe8;border-radius:17px;background:linear-gradient(145deg,#123c68,#0c2342);color:#58d2ff;font-size:29px;box-shadow:0 0 24px #087fe833,inset 0 0 16px #1688e422}
+.overview-benefit h3{margin:0 0 3px;color:#f5f8ff;font-size:clamp(18px,1.7vw,23px);letter-spacing:-.025em}
+.overview-benefit p{margin:0;color:#c0d0e4;font-size:clamp(13px,1.2vw,16px);line-height:1.5}
+.overview-trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:42px 2% 0}
+.overview-trust div{min-height:60px;display:flex;align-items:center;justify-content:center;gap:10px;padding:12px;border:1px solid #12569b;border-radius:999px;background:linear-gradient(120deg,#0d2c50,#0b1d35);color:#e6f1ff;font-size:clamp(11px,1.1vw,15px);font-weight:700;text-align:center}
+.overview-trust span{color:#43c8ff;font-size:22px}
+@media(max-width:900px){.overview-layout{grid-template-columns:1fr;gap:35px}.overview-laptop{max-width:760px;width:100%;margin:auto}.overview-benefits{grid-template-columns:1fr 1fr;gap:22px}.overview-benefit{grid-template-columns:54px minmax(0,1fr);gap:13px}.benefit-icon{width:54px;height:54px;font-size:24px}.overview-trust{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.overview-heading{margin-bottom:32px}.overview-heading h2{font-size:39px}.desktop-break{display:none}.overview-laptop{padding:0 0 14px}.laptop-screen{padding:6px;border-radius:14px 14px 8px 8px}.dashboard-app{grid-template-columns:84px minmax(0,1fr);min-height:245px}.dashboard-sidebar{padding:9px 5px}.dashboard-brand{font-size:11px;padding:2px 2px 12px;gap:4px}.brand-g{width:18px;height:18px;font-size:10px}.dashboard-nav{gap:4px;padding:7px 4px;font-size:7px}.dashboard-nav span{width:10px;font-size:10px}.dashboard-content{padding:8px}.dashboard-topbar{height:20px;font-size:7px}.dashboard-title{font-size:13px;margin:7px 0 9px}.dashboard-title small{font-size:7px}.dashboard-kpis{gap:4px}.dashboard-kpi{padding:7px 5px;border-radius:7px}.dashboard-kpi small{font-size:6px}.dashboard-kpi strong{font-size:clamp(8px,2.6vw,12px);margin:4px 0}.dashboard-kpi em{font-size:6px}.dashboard-lower{grid-template-columns:1.2fr .8fr;gap:5px;margin-top:6px}.dashboard-chart-card,.dashboard-payments{padding:7px;border-radius:7px}.dashboard-chart-card>b,.dashboard-payments>b{font-size:7px}.dashboard-chart-bars{height:66px;gap:4px}.chart-days{font-size:5px}.payment-donut{width:48px;height:48px;margin:9px auto 5px}.payment-donut:after{inset:9px}.payment-legend{font-size:5px;gap:2px}.laptop-base{height:8px}.overview-benefits{grid-template-columns:1fr;gap:18px}.overview-benefit{grid-template-columns:48px minmax(0,1fr);gap:13px}.benefit-icon{width:48px;height:48px;border-radius:13px;font-size:21px}.overview-benefit h3{font-size:17px}.overview-benefit p{font-size:13px}.overview-trust{grid-template-columns:1fr 1fr;gap:8px;margin:28px 0 0}.overview-trust div{min-height:55px;padding:9px 7px;font-size:10px;line-height:1.25;gap:6px}.overview-trust span{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.overview-benefit,.benefit-icon{transition:none}}
 </style></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix"></a>
@@ -123,7 +178,62 @@
 <main id="contenido">
 <div id="inicio" class="gestix-reference-hero" role="img" aria-label="Presentación de Gestix: sistema de gestión para comercios, POS, inventario, dashboard e integraciones">
   <img src="/assets/catalog/Gestix_%20Tu%20negocio%20bajo%20control%20(1).png" alt="Gestix: todo tu negocio bajo control. Presentación del sistema, POS y ventas, inventario, analítica e integraciones" fetchpriority="high">
-</div><section class="section tour-section" id="funcionalidades"><div class="wrap"><div class="heading"><div class="eyebrow">CONOCÉ GESTIX</div><h2>Una plataforma pensada para el día a día.</h2><p>Desde una venta rápida hasta el control completo de tu negocio, todo queda conectado.</p></div><div class="tour-grid"><article class="tour-card tour-main"><div class="tour-label">01 · OPERACIÓN</div><div class="tour-ui"><div class="tour-ui-top"><span>Gestix</span><span>Dashboard</span></div><div class="tour-metrics"><span><small>Ventas hoy</small><b>$284.500</b></span><span><small>Stock</small><b>186</b></span><span><small>Caja</small><b>$942.300</b></span></div><div class="tour-bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:45%"></i><i style="height:72%"></i><i style="height:62%"></i><i style="height:88%"></i></div></div><h3>Dashboard y control</h3><p>Visualizá lo importante y tomá decisiones con información clara.</p></article><article class="tour-card"><div class="tour-label">02 · VENTA</div><div class="mini-ui"><b>POS</b><span>Remera básica · $18.500</span><span>Zapatillas urbanas · $89.900</span><strong>Total · $108.400</strong></div><h3>POS y ventas</h3><p>Vendé rápido, controlá pagos y descontá stock automáticamente.</p></article><article class="tour-card"><div class="tour-label">03 · GESTIÓN</div><div class="mini-ui"><b>STOCK</b><span>Sucursal Centro · 186 productos</span><span>Alertas · 4 productos</span><strong>ARS + USD</strong></div><h3>Stock y finanzas</h3><p>Stock, caja, movimientos y monedas separadas en un mismo sistema.</p></article></div></div></section><section class="section capabilities-section reveal"><div class="wrap"><div class="heading"><div class="eyebrow">TODO EN UN SOLO LUGAR</div><h2>Todo lo que podés hacer con Gestix.</h2><p>Herramientas conectadas para que puedas vender, controlar y administrar tu negocio sin depender de planillas.</p></div><div class="cap-grid"><article><span>01</span><h3>Ventas y POS</h3><p>Vendé rápido, cobrá y registrá cada operación con control de stock.</p></article><article><span>02</span><h3>Stock inteligente</h3><p>Controlá productos, IMEI, movimientos y transferencias entre sucursales.</p></article><article><span>03</span><h3>Caja y finanzas</h3><p>Ingresos, egresos, cierres y monedas ARS + USD en un mismo lugar.</p></article><article><span>04</span><h3>Clientes y CRM</h3><p>Historial, cuentas corrientes, presupuestos y seguimiento comercial.</p></article><article><span>05</span><h3>Compras y proveedores</h3><p>Registrá compras, costos, proveedores y movimientos de mercadería.</p></article><article><span>06</span><h3>Analítica y reportes</h3><p>Transformá tus operaciones en información para entender el negocio.</p></article><article><span>07</span><h3>Reparaciones y usados</h3><p>Herramientas para comercios del rubro celulares y reparación: gestioná equipos, estados y datos del cliente.</p></article><article><span>08</span><h3>Usuarios y permisos</h3><p>Definí roles y accesos para que cada persona vea lo que necesita.</p></article></div></div></section><section class="section audience-section reveal"><div class="wrap"><div class="heading"><div class="eyebrow">¿PARA QUIÉN ES GESTIX?</div><h2>Un sistema para tu rubro, no importa qué vendas.</h2><p>Desde un local de ropa hasta una ferretería: organizá ventas, stock, caja y clientes en un solo lugar.</p></div><div class="rubros-tags" aria-label="Rubros compatibles"><span>Indumentaria</span><span>Calzado</span><span>Tecnología</span><span>Accesorios</span><span>Ferretería</span><span>Regalería</span><span>Hogar</span><span>Y más</span></div><div class="audience-grid"><article class="audience-card"><div class="audience-icon">▣</div><h3>Comercios de todos los rubros</h3><p>Indumentaria, tecnología, accesorios, ferreterías y mucho más: gestioná ventas, stock, caja y clientes desde un solo sistema.</p></article><article class="audience-card"><div class="audience-icon">⌂</div><h3>Negocios con sucursales</h3><p>Administrá varias sucursales con stock y operaciones organizadas.</p></article><article class="audience-card"><div class="audience-icon">↗</div><h3>Ventas online</h3><p>Centralizá operaciones de mostrador, catálogo y canales online.</p></article><article class="audience-card"><div class="audience-icon">⚙</div><h3>Reparaciones y usados</h3><p>Funciones específicas para negocios de celulares y servicio técnico.</p></article><article class="audience-card"><div class="audience-icon">✓</div><h3>Equipos de trabajo</h3><p>Asigná roles y permisos para que cada usuario tenga acceso a lo que necesita.</p></article></div></div></section><section class="section start-section reveal"><div class="wrap"><div class="heading"><div class="eyebrow">EMPEZÁ HOY</div><h2>De tu primera venta al control total del negocio.</h2><p>Conocé Gestix con un recorrido simple y empezá a organizar tus operaciones.</p></div><div class="start-grid"><article class="start-card"><span class="start-number">01</span><div class="start-icon">✦</div><h3>Creá tu cuenta</h3><p>Registrate online con tu correo y conocé la plataforma.</p></article><article class="start-card"><span class="start-number">02</span><div class="start-icon">▤</div><h3>Organizá tu comercio</h3><p>Cargá tus productos y prepará ventas, stock, caja y usuarios según tu operación.</p></article><article class="start-card"><span class="start-number">03</span><div class="start-icon">↗</div><h3>Elegí cómo crecer</h3><p>Compará los planes y elegí las funciones que necesitás para tu negocio.</p></article></div><div class="start-actions"><a class="btn green" href="https://app.gestix.com.ar/prueba-gratis">Probar 14 días gratis</a><a class="btn ghost" href="#planes">Comparar planes</a></div></div></section><section class="section reveal" id="planes"><div class="wrap"><div class="heading"><div class="eyebrow">PLANES SIMPLES Y CLAROS</div><h2>Elegí el plan que mejor se adapta a tu negocio.</h2><p>Empezá con lo esencial y escalá cuando lo necesites. Contratá online y administrá tu cuenta desde Gestix.</p></div><div class="plans plans-refined">
+</div><section class="section tour-section gestix-overview" id="funcionalidades">
+  <div class="wrap">
+    <div class="heading overview-heading">
+      <div class="eyebrow">CONOCÉ GESTIX</div>
+      <h2>El sistema de gestión completo<br class="desktop-break"> para tu <span class="overview-accent">comercio</span>.</h2>
+      <p>Ventas, stock, caja, facturación, reparaciones y más, en un solo lugar.</p>
+    </div>
+    <div class="overview-layout">
+      <div class="overview-laptop" aria-label="Vista ilustrativa del panel de Gestix">
+        <div class="laptop-screen">
+          <div class="dashboard-app">
+            <aside class="dashboard-sidebar">
+              <div class="dashboard-brand"><span class="brand-g">G</span> Gestix</div>
+              <div class="dashboard-nav active"><span>▦</span> Dashboard</div>
+              <div class="dashboard-nav"><span>▣</span> Ventas (POS)</div>
+              <div class="dashboard-nav"><span>◇</span> Productos</div>
+              <div class="dashboard-nav"><span>▤</span> Stock</div>
+              <div class="dashboard-nav"><span>▧</span> Compras</div>
+              <div class="dashboard-nav"><span>♙</span> Clientes</div>
+              <div class="dashboard-nav"><span>▣</span> Caja</div>
+              <div class="dashboard-nav"><span>▥</span> Reportes</div>
+              <div class="dashboard-nav"><span>⚙</span> Configuración</div>
+            </aside>
+            <div class="dashboard-content">
+              <div class="dashboard-topbar"><span>Sucursal Centro</span><span class="dashboard-avatar">G</span></div>
+              <div class="dashboard-title">Dashboard <small>Resumen de tu negocio</small></div>
+              <div class="dashboard-kpis">
+                <div class="dashboard-kpi kpi-sales"><small>Ventas hoy</small><strong>$284.500</strong><em>↑ Actividad del día</em></div>
+                <div class="dashboard-kpi"><small>Productos en stock</small><strong>186</strong><em>Inventario</em></div>
+                <div class="dashboard-kpi"><small>Saldo de caja</small><strong>$942.300</strong><em>Disponible</em></div>
+              </div>
+              <div class="dashboard-lower">
+                <div class="dashboard-chart-card"><b>Ventas de la semana</b><div class="dashboard-chart-bars"><i style="height:34%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:61%"></i><i style="height:56%"></i><i style="height:78%"></i><i style="height:94%"></i></div><div class="chart-days"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div></div>
+                <div class="dashboard-payments"><b>Medios de pago</b><div class="payment-donut"></div><div class="payment-legend"><span>● Efectivo</span><span>● Tarjeta</span><span>● Transferencia</span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop-base"><span></span></div>
+        <div class="laptop-shadow"></div>
+      </div>
+      <div class="overview-benefits">
+        <article class="overview-benefit"><div class="benefit-icon">🛒</div><div><h3>POS y ventas</h3><p>Vendé rápido, aceptá distintos medios de pago y controlá tu caja.</p></div></article>
+        <article class="overview-benefit"><div class="benefit-icon">◇</div><div><h3>Stock inteligente</h3><p>Controlá tu inventario, alertas y movimientos de productos.</p></div></article>
+        <article class="overview-benefit"><div class="benefit-icon">▥</div><div><h3>Gestión y análisis</h3><p>Reportes claros para tomar mejores decisiones.</p></div></article>
+        <article class="overview-benefit"><div class="benefit-icon">✦</div><div><h3>Y mucho más</h3><p>Facturación ARCA, reparaciones, teléfonos usados, catálogo online, integraciones y Gestix IA.</p></div></article>
+      </div>
+    </div>
+    <div class="overview-trust">
+      <div><span>ϟ</span> Todo en un solo sistema</div>
+      <div><span>☁</span> En la nube, siempre disponible</div>
+      <div><span>▣</span> Funciona en PC, tablet y celular</div>
+      <div><span>◇</span> Roles y permisos por usuario</div>
+    </div>
+  </div>
+</section><section class="section capabilities-section reveal"><div class="wrap"><div class="heading"><div class="eyebrow">TODO EN UN SOLO LUGAR</div><h2>Todo lo que podés hacer con Gestix.</h2><p>Herramientas conectadas para que puedas vender, controlar y administrar tu negocio sin depender de planillas.</p></div><div class="cap-grid"><article><span>01</span><h3>Ventas y POS</h3><p>Vendé rápido, cobrá y registrá cada operación con control de stock.</p></article><article><span>02</span><h3>Stock inteligente</h3><p>Controlá productos, IMEI, movimientos y transferencias entre sucursales.</p></article><article><span>03</span><h3>Caja y finanzas</h3><p>Ingresos, egresos, cierres y monedas ARS + USD en un mismo lugar.</p></article><article><span>04</span><h3>Clientes y CRM</h3><p>Historial, cuentas corrientes, presupuestos y seguimiento comercial.</p></article><article><span>05</span><h3>Compras y proveedores</h3><p>Registrá compras, costos, proveedores y movimientos de mercadería.</p></article><article><span>06</span><h3>Analítica y reportes</h3><p>Transformá tus operaciones en información para entender el negocio.</p></article><article><span>07</span><h3>Reparaciones y usados</h3><p>Herramientas para comercios del rubro celulares y reparación: gestioná equipos, estados y datos del cliente.</p></article><article><span>08</span><h3>Usuarios y permisos</h3><p>Definí roles y accesos para que cada persona vea lo que necesita.</p></article></div></div></section><section class="section audience-section reveal"><div class="wrap"><div class="heading"><div class="eyebrow">¿PARA QUIÉN ES GESTIX?</div><h2>Un sistema para tu rubro, no importa qué vendas.</h2><p>Desde un local de ropa hasta una ferretería: organizá ventas, stock, caja y clientes en un solo lugar.</p></div><div class="rubros-tags" aria-label="Rubros compatibles"><span>Indumentaria</span><span>Calzado</span><span>Tecnología</span><span>Accesorios</span><span>Ferretería</span><span>Regalería</span><span>Hogar</span><span>Y más</span></div><div class="audience-grid"><article class="audience-card"><div class="audience-icon">▣</div><h3>Comercios de todos los rubros</h3><p>Indumentaria, tecnología, accesorios, ferreterías y mucho más: gestioná ventas, stock, caja y clientes desde un solo sistema.</p></article><article class="audience-card"><div class="audience-icon">⌂</div><h3>Negocios con sucursales</h3><p>Administrá varias sucursales con stock y operaciones organizadas.</p></article><article class="audience-card"><div class="audience-icon">↗</div><h3>Ventas online</h3><p>Centralizá operaciones de mostrador, catálogo y canales online.</p></article><article class="audience-card"><div class="audience-icon">⚙</div><h3>Reparaciones y usados</h3><p>Funciones específicas para negocios de celulares y servicio técnico.</p></article><article class="audience-card"><div class="audience-icon">✓</div><h3>Equipos de trabajo</h3><p>Asigná roles y permisos para que cada usuario tenga acceso a lo que necesita.</p></article></div></div></section><section class="section start-section reveal"><div class="wrap"><div class="heading"><div class="eyebrow">EMPEZÁ HOY</div><h2>De tu primera venta al control total del negocio.</h2><p>Conocé Gestix con un recorrido simple y empezá a organizar tus operaciones.</p></div><div class="start-grid"><article class="start-card"><span class="start-number">01</span><div class="start-icon">✦</div><h3>Creá tu cuenta</h3><p>Registrate online con tu correo y conocé la plataforma.</p></article><article class="start-card"><span class="start-number">02</span><div class="start-icon">▤</div><h3>Organizá tu comercio</h3><p>Cargá tus productos y prepará ventas, stock, caja y usuarios según tu operación.</p></article><article class="start-card"><span class="start-number">03</span><div class="start-icon">↗</div><h3>Elegí cómo crecer</h3><p>Compará los planes y elegí las funciones que necesitás para tu negocio.</p></article></div><div class="start-actions"><a class="btn green" href="https://app.gestix.com.ar/prueba-gratis">Probar 14 días gratis</a><a class="btn ghost" href="#planes">Comparar planes</a></div></div></section><section class="section reveal" id="planes"><div class="wrap"><div class="heading"><div class="eyebrow">PLANES SIMPLES Y CLAROS</div><h2>Elegí el plan que mejor se adapta a tu negocio.</h2><p>Empezá con lo esencial y escalá cuando lo necesites. Contratá online y administrá tu cuenta desde Gestix.</p></div><div class="plans plans-refined">
 <article class="plan plan-inicial">
   <div class="plan-kicker">PARA EMPEZAR</div><h3>Inicial</h3>
   <p>Lo esencial para organizar las ventas y el día a día de tu comercio.</p>
