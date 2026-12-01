@@ -1,12 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 447 447" role="img" aria-labelledby="title desc">
-<title id="title">Mercado Libre</title><desc id="desc">Emblema ovalado amarillo y blanco con un apretón de manos azul oscuro</desc>
-<defs><clipPath id="oval"><ellipse cx="223.5" cy="223.5" rx="187" ry="129"/></clipPath></defs>
-<g clip-path="url(#oval)">
-<rect width="447" height="447" fill="#ffdc00"/>
-<path d="M18 180 65 139 118 99 168 122 202 111 236 105 278 120 322 126 378 102 430 143 447 183 447 223 381 249 331 233 291 207 257 177 229 160 204 164 176 190 151 205 122 194 77 214 18 198Z" fill="#fff" stroke="#2d3277" stroke-width="7" stroke-linejoin="round"/>
-<path d="M53 139 112 103 166 124 190 128M279 121 321 126 379 101 424 139" fill="none" stroke="#2d3277" stroke-width="7" stroke-linecap="round"/>
-<path d="M169 179 195 151Q224 123 253 145L324 203Q343 218 328 237L317 248Q303 262 286 250L275 263Q260 278 243 266L232 277Q217 289 201 275L189 278Q172 281 164 263L151 263Q135 261 133 244L126 244Q108 241 109 223Q110 207 126 202Q142 198 152 211L159 199Z" fill="#fff" stroke="#2d3277" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="m276 228 34 35M258 246l27 29M238 261l19 19M153 212q-11-10-23-5-14 7-10 22 4 15 19 14M176 218q-12-11-24-3-12 8-7 22 5 14 19 12M195 235q-11-11-23-3-12 8-6 22 6 13 19 10M211 253q-10-10-20-3-10 8-5 19 6 12 17 9" fill="none" stroke="#2d3277" stroke-width="7" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" role="img" aria-labelledby="t d">
+<title id="t">Mercado Libre</title><desc id="d">Emblema ovalado amarillo y blanco con apretón de manos azul</desc>
+<defs><clipPath id="badge"><ellipse cx="200" cy="135" rx="185" ry="124"/></clipPath></defs>
+<g clip-path="url(#badge)">
+<rect width="400" height="270" fill="#ffdc00"/>
+<!-- banda blanca central -->
+<path d="M8 104 C45 83 69 57 103 45 C133 34 156 58 184 57 C204 45 222 34 247 39 C276 44 291 65 318 61 C347 57 365 43 392 58 L400 168 C363 176 337 192 306 184 C277 177 258 156 235 144 C214 132 200 133 181 149 C160 167 147 179 125 174 C94 168 75 147 43 148 L8 137Z" fill="#fff" stroke="#2d3277" stroke-width="6" stroke-linejoin="round"/>
+<!-- brazo izquierdo -->
+<path d="M12 108 C42 117 70 128 94 137 C111 143 122 151 136 163" fill="none" stroke="#2d3277" stroke-width="6" stroke-linecap="round"/>
+<!-- brazo derecho -->
+<path d="M388 109 C354 119 330 132 306 144 C291 151 278 161 266 173" fill="none" stroke="#2d3277" stroke-width="6" stroke-linecap="round"/>
+<!-- manos enlazadas -->
+<path d="M158 112 L186 83 C204 65 226 65 246 79 L321 132 C337 143 339 158 327 170 L317 180 C306 191 291 190 279 181 L268 193 C256 205 239 204 227 194 L217 204 C205 214 188 210 179 199 L166 202 C151 204 140 193 139 179 L129 178 C113 176 105 163 110 149 C115 136 128 130 141 135 L151 139 C145 130 148 120 158 112Z" fill="#fff" stroke="#2d3277" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 86 C202 70 221 72 239 85 L314 139 C326 148 329 158 320 168 C311 178 300 176 290 168 L268 149 M267 191 L239 164 M226 194 L204 174 M179 199 L161 181" fill="none" stroke="#2d3277" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- dedos del apretón -->
+<path d="M143 138 C132 130 119 136 116 147 C113 158 120 169 132 170 L143 170 C138 181 146 193 158 193 C164 204 180 207 190 197 C202 207 215 205 222 194" fill="#fff" stroke="#2d3277" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M144 140 C153 130 167 133 173 143 C184 134 198 141 200 153 C212 147 225 156 223 169 C236 165 246 175 242 187" fill="none" stroke="#2d3277" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M273 150 298 175 M252 166 276 190" fill="none" stroke="#2d3277" stroke-width="6" stroke-linecap="round"/>
 </g>
-<ellipse cx="223.5" cy="223.5" rx="187" ry="129" fill="none" stroke="#2d3277" stroke-width="8"/>
+<ellipse cx="200" cy="135" rx="185" ry="124" fill="none" stroke="#2d3277" stroke-width="8"/>
 </svg>
