@@ -383,6 +383,20 @@
 .audience-html-card .audience-photo{height:170px;min-height:170px;margin-top:auto;padding:8px 0 0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:none!important;border-radius:0}
 .audience-html-card .audience-photo img{display:block!important;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center bottom;margin:0 auto;filter:drop-shadow(0 8px 12px #00132c99)}
 @media(max-width:760px){.audience-html-grid{gap:14px}.audience-html-card{padding:18px 16px 12px}.audience-html-card .audience-photo{height:145px;min-height:145px}}
+</style><style id="gestix-rubros-image-frame-fix">
+/* Final override: one consistent image frame across all five cards */
+#rubros .audience-html-grid{align-items:stretch!important}
+#rubros .audience-html-card{display:flex!important;flex-direction:column!important;min-height:440px!important;padding-bottom:14px!important}
+#rubros .audience-html-card .audience-photo{flex:0 0 164px!important;width:100%!important;height:164px!important;min-height:164px!important;max-height:164px!important;margin-top:auto!important;padding:0!important;overflow:hidden!important;display:flex!important;align-items:flex-end!important;justify-content:center!important;background:none!important;border-radius:0 0 18px 18px!important}
+#rubros .audience-html-card .audience-photo img{display:block!important;flex:0 0 auto!important;width:100%!important;height:164px!important;max-width:100%!important;max-height:164px!important;object-fit:contain!important;object-position:center bottom!important;margin:0!important;transform:none!important;filter:drop-shadow(0 8px 12px #00132c99)!important}
+#rubros .audience-html-card:nth-child(1) .audience-photo{padding-top:8px!important}
+#rubros .audience-html-card:nth-child(1) .audience-photo img{clip-path:inset(7px 0 0 0)!important}
+#rubros .audience-html-card:nth-child(5) .audience-photo img{width:100%!important;height:164px!important;object-fit:cover!important;object-position:center 64%!important}
+@media(max-width:760px){
+#rubros .audience-html-card{min-height:410px!important}
+#rubros .audience-html-card .audience-photo{flex-basis:140px!important;height:140px!important;min-height:140px!important;max-height:140px!important}
+#rubros .audience-html-card .audience-photo img{height:140px!important;max-height:140px!important}
+}
 </style></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix"></a>
