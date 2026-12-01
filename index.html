@@ -21,6 +21,40 @@
 .analytics-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.analytics-kpis i{display:flex;flex-direction:column;padding:9px 6px;border:1px solid #e3e9f0;border-radius:7px;font-style:normal}.analytics-kpis small{font-size:7px;color:#8290a2}.analytics-kpis b{font-size:13px}.product-feature h3{font-size:19px;margin:13px 0 3px;color:#fff}.product-feature p{font-size:12px;line-height:1.5;color:#b3c9df;margin:0}
 @media(max-width:950px){.hero-v2-grid{grid-template-columns:1fr;gap:32px}.hero-v2-copy{max-width:760px}.product-window{transform:none}.product-feature-grid{margin-top:30px}}
 @media(max-width:620px){.hero-v2{padding:42px 0 55px}.hero-v2 h1{font-size:43px}.hero-v2-copy>p{font-size:15px}.hero-actions .btn{width:100%}.product-window{grid-template-columns:86px 1fr;min-height:0;padding:6px}.product-sidebar{font-size:7px;padding:6px 4px;gap:4px}.product-sidebar>span{padding:7px 4px}.product-brand img{height:25px}.product-dashboard{padding:7px}.welcome-panel{padding:10px}.welcome-panel strong{font-size:15px}.dashboard-metrics{grid-template-columns:repeat(2,1fr);gap:5px}.dashboard-metrics>div{padding:7px}.dashboard-metrics b{font-size:12px}.dashboard-toolbar span{font-size:7px;padding:5px}.dashboard-chart{display:none}.product-feature-grid{grid-template-columns:1fr;gap:13px}.feature-preview{height:155px}.product-feature{padding:13px}}
+
+/* Fidelity and responsive corrections after visual review */
+.hero-v2-grid{grid-template-columns:minmax(410px,.95fr) minmax(0,1.05fr);gap:28px}
+.hero-v2-copy{max-width:560px}
+.hero-v2 h1{font-size:clamp(37px,4.35vw,60px);line-height:1.02;letter-spacing:-.058em;max-width:560px}
+.hero-v2 h1 .gradient{white-space:normal}
+.hero-product{min-width:0}
+.product-window{grid-template-columns:132px minmax(0,1fr);min-height:420px;transform:none;border-radius:22px;padding:8px;box-shadow:0 0 0 1px #1365a8,0 24px 65px #00101f,0 0 42px #0879f066}
+.product-sidebar{font-size:9px}
+.product-dashboard{padding:13px}
+.dashboard-metrics{grid-template-columns:repeat(4,minmax(0,1fr))}
+.dashboard-metrics>div{min-height:74px;padding:9px}
+.dashboard-metrics b{font-size:clamp(11px,1.25vw,16px)}
+.dashboard-chart{min-height:100px}
+.chart-bars{height:64px}
+.product-feature-grid{gap:18px;margin-top:38px}
+.product-feature{padding:17px;background:linear-gradient(145deg,#102e50,#071a32);border-color:#1b6099;box-shadow:0 12px 30px #00101f55,inset 0 1px #ffffff0c}
+.feature-preview{height:180px;padding:13px;border:1px solid #dce6f2;box-shadow:0 10px 28px #0003}
+.product-feature h3{font-size:20px;margin-top:15px}
+.product-feature p{font-size:13px;line-height:1.55}
+@media(max-width:1050px) and (min-width:701px){
+ .hero-v2-grid{grid-template-columns:minmax(390px,.95fr) minmax(0,1.05fr);gap:22px}
+ .hero-v2 h1{font-size:clamp(37px,4.2vw,48px)}
+ .product-window{grid-template-columns:112px minmax(0,1fr);min-height:390px}
+ .product-sidebar{font-size:8px}
+ .dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dashboard-chart{display:none}
+}
+@media(max-width:700px){
+ .hero-v2-grid{grid-template-columns:minmax(0,1fr);gap:25px}
+ .hero-v2 h1{font-size:clamp(38px,10vw,48px)}
+ .product-window{grid-template-columns:92px minmax(0,1fr);min-height:0}
+ .dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 </style></head><body><header><div class="wrap nav"><a href="#inicio"><img class="logo logo-new" src="gestix-logo-fondo-oscuro.png" alt="Gestix"></a><nav class="navlinks"><a href="#inicio">Inicio</a><a href="#funciones">Funciones</a><a href="#planes">Planes</a><a href="#integraciones">Integraciones</a><a href="contacto.html">Contacto</a></nav><a class="navbtn trial-btn" href="https://app.gestix.com.ar/prueba-gratis">Probar 14 días gratis</a><a class="navbtn" href="https://app.gestix.com.ar">Ingresar</a><button class="menu" aria-label="Abrir menú" aria-expanded="false" onclick="const n=document.querySelector('.navlinks');const open=n.classList.toggle('show');this.setAttribute('aria-expanded',open)">☰</button></div></header><main id="inicio"><section class="hero hero-v2" id="inicio"><div class="wrap">
   <div class="hero-v2-grid">
     <div class="hero-v2-copy">
