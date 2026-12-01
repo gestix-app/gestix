@@ -467,6 +467,27 @@
 /* Igualar el fondo de Herramientas al lenguaje visual de las demás secciones */
 #herramientas{background:radial-gradient(ellipse at 50% 0%,#123c7138,transparent 52%),linear-gradient(180deg,#0b1b2e 0%,#0e2137 100%)!important}
 #herramientas:before{background:radial-gradient(circle at 0% 45%,#0c6bb322,transparent 32%),radial-gradient(circle at 100% 80%,#1551a522,transparent 30%)!important;background-image:none!important;mask-image:none!important}
+</style><style id="gestix-global-neon-wave-background">
+/* Fondo global Gestix: continuo en toda la landing, no limitado a una sección */
+html{background:#03152c!important;scroll-behavior:smooth}
+body{position:relative!important;isolation:isolate;background:#03152c!important;color:#f4f8ff}
+body:before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;background:
+radial-gradient(ellipse 42% 30% at 0% 9%,#0759a966 0%,#06376b44 36%,transparent 75%),
+radial-gradient(ellipse 38% 28% at 100% 24%,#063f8d66 0%,#052d5a44 42%,transparent 76%),
+radial-gradient(ellipse 45% 32% at 0% 61%,#07509b55 0%,#052d5b33 42%,transparent 76%),
+radial-gradient(ellipse 42% 34% at 100% 88%,#06468c66 0%,#052d5a33 42%,transparent 76%),
+linear-gradient(115deg,#03152c 0%,#041b36 48%,#03152c 100%)}
+body:after{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;opacity:.72;background:
+radial-gradient(ellipse 72% 34% at -18% 8%,transparent 68%,#0878d5aa 68.3%,#00c8ff 68.55%,transparent 69.1%),
+radial-gradient(ellipse 68% 34% at 118% 28%,transparent 68%,#0878d5aa 68.3%,#00c8ff 68.55%,transparent 69.1%),
+radial-gradient(ellipse 72% 34% at -18% 62%,transparent 68%,#0878d588 68.3%,#00c8ff 68.55%,transparent 69.1%),
+radial-gradient(ellipse 68% 34% at 118% 91%,transparent 68%,#0878d599 68.3%,#00c8ff 68.55%,transparent 69.1%)}
+#contenido,.section,main>section,footer{background:transparent!important}
+#contenido{position:relative;z-index:0}
+#herramientas,#rubros,#funcionalidades,#empeza,#planes,#integraciones,#preguntas{background:transparent!important}
+#herramientas:before,#rubros:before{opacity:.18!important}
+footer{border-top:1px solid #12508366}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix"></a>
