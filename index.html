@@ -593,7 +593,14 @@ footer{border-top:1px solid #12508355}
 @media (min-width:851px){.gestix-showcase-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.showcase-screen{height:clamp(220px,27vw,300px)}}
 @media (min-width:621px) and (max-width:850px){.gestix-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gestix-showcase-card:last-child{grid-column:1/-1}.showcase-screen{height:clamp(230px,34vw,310px)}}
 @media (max-width:620px){.gestix-showcase-grid{grid-template-columns:1fr}.gestix-showcase-card:last-child{grid-column:auto}}
-</style></head><body><header class="site-header">
+</style><style id="gestix-showcase-real-captures">
+.showcase-image-screen{height:clamp(210px,22vw,300px);padding:0;background-color:#06172b;background-image:url("/assets/catalog/header%202.png");background-repeat:no-repeat;background-size:300% 100%;border-bottom:1px solid #087fc0}
+.showcase-image-pos{background-position:0% 50%}
+.showcase-image-stock{background-position:50% 50%}
+.showcase-image-dashboard{background-position:100% 50%}
+@media(max-width:720px){.showcase-image-screen{height:clamp(190px,56vw,280px)}}
+</style>
+</head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix"></a>
     <button class="menu" type="button" aria-label="Abrir menú" aria-expanded="false" onclick="const n=document.querySelector('.navlinks');const open=n.classList.toggle('show');this.setAttribute('aria-expanded',String(open));">☰</button>
@@ -632,7 +639,7 @@ footer{border-top:1px solid #12508355}
     </div>
     <div class="gestix-showcase-grid">
       <article class="gestix-showcase-card">
-        <div class="showcase-screen pos-screen" aria-label="Vista ilustrativa del punto de venta">
+        <div class="showcase-screen showcase-image-screen showcase-image-pos" role="img" aria-label="Captura de Gestix: POS y ventas">
           <div class="showcase-appbar"><span class="showcase-brand"><b class="showcase-g">G</b> Gestix</span><span class="showcase-branch">⌖ Sucursal 1 <i>⌄</i></span><span class="showcase-currency">ARS — Pesos Arg. <i>⌄</i></span></div>
           <div class="showcase-pos-layout">
             <div class="showcase-pos-main">
@@ -650,7 +657,7 @@ footer{border-top:1px solid #12508355}
         <div class="gestix-showcase-copy"><div class="showcase-feature-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M5 8h5l4 23h23l5-16H12"/><circle cx="19" cy="38" r="2.5"/><circle cx="34" cy="38" r="2.5"/></svg></div><div><h3>POS y Ventas</h3><p>Ventas rápidas, control de stock en tiempo real y múltiples formas de cobro.</p></div></div>
       </article>
       <article class="gestix-showcase-card">
-        <div class="showcase-screen stock-screen" aria-label="Vista ilustrativa del inventario">
+        <div class="showcase-screen showcase-image-screen showcase-image-stock" role="img" aria-label="Captura de Gestix: inventario y stock">
           <div class="showcase-appbar"><span class="showcase-brand"><b class="showcase-g">G</b> Gestix</span><span class="showcase-branch">⌖ Sucursal 1 <i>⌄</i></span></div>
           <div class="showcase-table-title"><strong>Inventario <small>(234)</small></strong><span>＋ Nuevo producto</span></div>
           <div class="showcase-table">
@@ -665,7 +672,7 @@ footer{border-top:1px solid #12508355}
         <div class="gestix-showcase-copy"><div class="showcase-feature-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m24 4 19 11-19 11L5 15 24 4Z"/><path d="M5 24l19 11 19-11M5 33l19 11 19-11M24 26v9"/></svg></div><div><h3>Inventario y Stock</h3><p>Control total de tu inventario, costos, precios y transferencias entre sucursales.</p></div></div>
       </article>
       <article class="gestix-showcase-card">
-        <div class="showcase-screen dashboard-screen" aria-label="Vista ilustrativa del dashboard y la analítica">
+        <div class="showcase-screen showcase-image-screen showcase-image-dashboard" role="img" aria-label="Captura de Gestix: dashboard y analítica">
           <div class="showcase-appbar"><span class="showcase-brand"><b class="showcase-g">G</b> Gestix</span><span class="showcase-branch">⌖ Sucursal 1 <i>⌄</i></span><span class="showcase-currency">▦ Ene – Dic <i>⌄</i></span></div>
           <div class="showcase-dashboard">
             <strong class="dashboard-label">Resumen del negocio</strong>
