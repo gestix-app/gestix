@@ -612,6 +612,11 @@ footer{border-top:1px solid #12508355}
 .showcase-image-dashboard{background-image:url("/assets/catalog/Panel%20Gestix_%20resumen%20empresarial%20en%20vivo-3.png");background-position:center}
 @media(max-width:720px){.showcase-image-screen{height:clamp(190px,56vw,280px)}}
 </style>
+<style id="gestix-showcase-image-fit-fix">
+/* Mostrar las capturas completas, sin recortes ni deformación */
+.showcase-image-screen{height:auto!important;aspect-ratio:3/2;min-height:0;padding:0!important;background-size:contain!important;background-position:center!important;background-repeat:no-repeat!important;background-color:#06172b!important;}
+@media(max-width:720px){.showcase-image-screen{height:auto!important;aspect-ratio:3/2;min-height:0}}
+</style>
 </head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix"></a>
