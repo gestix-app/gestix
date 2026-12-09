@@ -635,6 +635,35 @@ footer{border-top:1px solid #12508355}
 @media(max-width:560px){.gestix-hero-actions{gap:10px}.gestix-hero-cta,.gestix-hero-secondary{flex:1 1 100%;min-height:52px;font-size:16px}.gestix-hero-trust{font-size:13px;gap:6px 16px}}
 @media(prefers-reduced-motion:reduce){.gestix-hero-cta,.gestix-hero-cta span,.gestix-hero-secondary,.site-header .nav-ingresar{transition:none}.gestix-hero-cta:hover,.gestix-hero-cta:hover span{transform:none}}
 </style>
+<style id="gestix-mobile-a11y-style">
+/* Tabla comparativa: en móvil cada función es una tarjeta con los 3 planes */
+@media(max-width:720px){
+.compare.compare-refined{overflow:visible;border:0;border-radius:0;box-shadow:none;background:none}
+.compare-refined table{min-width:0;width:100%;background:none}
+.compare-refined thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.compare-refined tbody,.compare-refined tr{display:block}
+.compare-refined tbody tr:not(.compare-group){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 8px;border:1px solid #284766;border-radius:14px;background:#091a2d;overflow:hidden}
+.compare-refined tbody tr:not(.compare-group) td{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;padding:6px 6px 12px;border:0;text-align:center;font-size:14px;color:#e2ecf7}
+.compare-refined tbody tr:not(.compare-group) td:first-child{grid-column:1/-1;align-items:flex-start;padding:12px 14px 6px;text-align:left;font-size:14px;font-weight:700;color:#f7f9fc}
+.compare-refined tbody tr:not(.compare-group) td:nth-child(n+2)::before{display:block;color:#8fb3d6;font-size:12px;font-weight:700;line-height:1.2}
+.compare-refined tbody tr:not(.compare-group) td:nth-child(2)::before{content:"Inicial"}
+.compare-refined tbody tr:not(.compare-group) td:nth-child(3)::before{content:"Profesional"}
+.compare-refined tbody tr:not(.compare-group) td:nth-child(4)::before{content:"Premium"}
+.compare-refined tbody tr:not(.compare-group) td:nth-child(3){background:#0f2a48}
+.compare-refined .compare-group td{display:block;margin:18px 0 8px;padding:4px 2px;background:none;border:0;text-align:left;font-size:12px}
+.compare-refined tbody tr:first-child.compare-group td{margin-top:4px}
+}
+/* Móvil: la barra fija inferior ya ofrece la prueba gratis, no se repite en el header */
+@media(max-width:620px){.site-header .navbtn{display:none}.site-header .menu{margin-left:auto;min-width:44px;min-height:44px}}
+/* Tamaños mínimos de texto */
+.compare-title span,.premium-note,small.premium-note,.plan-kicker,.cap-tags span,footer .bottom{font-size:12px!important}
+.plan-includes span,.plan .badge{font-size:11px!important}
+@media(max-width:720px){.audience-html-tags span{font-size:12px!important}.hub-status{font-size:10px!important}}
+@media(max-width:560px){.gestix-hero-kicker{font-size:10px!important}}
+/* Áreas táctiles */
+.cta-secondary a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+@media(max-width:720px){.foot a{display:flex!important;align-items:center;min-height:44px;padding:0!important}}
+</style>
 </head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix"></a>
@@ -840,7 +869,7 @@ footer{border-top:1px solid #12508355}
 </article>
 </div>
 <div class="compare-title"><strong>Compará los planes</strong><span>Revisá qué incluye cada nivel antes de elegir.</span></div>
-<div class="compare compare-refined"><table><thead><tr><th>Funcionalidad</th><th>Inicial</th><th>Profesional</th><th>Premium</th></tr></thead><tbody>
+<div class="compare compare-refined"><table><thead><tr><th scope="col">Funcionalidad</th><th scope="col">Inicial</th><th scope="col">Profesional</th><th scope="col">Premium</th></tr></thead><tbody>
 <tr class="compare-group"><td colspan="4">Capacidad y operación</td></tr>
 <tr><td>Usuarios</td><td>Hasta 3</td><td>Hasta 10</td><td>Hasta 50</td></tr>
 <tr><td>Sucursales</td><td>1</td><td>Hasta 5</td><td>Hasta 20</td></tr>
