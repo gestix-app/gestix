@@ -1,0 +1,49 @@
+/* Header y footer compartidos para las páginas secundarias (soporte, contacto, privacidad, 404).
+   Replica el aspecto del header y footer de index.html. */
+body.gx-page{margin:0;background:#0b1a2d;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.gx-page .gx-main{min-height:calc(100vh - 76px)}
+
+.gx-header{position:sticky;top:0;z-index:50;background:#071a32f2;border-bottom:1px solid #1e4d78;backdrop-filter:blur(10px)}
+.gx-nav{position:relative;max-width:1180px;height:76px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:22px}
+.gx-brand{display:flex;align-items:center;flex:0 0 auto}
+.gx-brand img{display:block;width:140px;height:auto}
+.gx-links{display:flex;align-items:center;gap:clamp(16px,2.5vw,32px);margin-left:auto}
+.gx-links a,.gx-login,.gx-trial{text-decoration:none;white-space:nowrap}
+.gx-links a{color:#eef5ff;font-size:14px;font-weight:650;transition:color .2s}
+.gx-links a:hover,.gx-links a[aria-current="page"]{color:#36c9ff}
+.gx-login{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #2b5a85;border-radius:12px;color:#eef5ff;font-size:13px;font-weight:700;transition:border-color .2s,color .2s}
+.gx-login:hover{border-color:#36caff;color:#36caff}
+.gx-trial{display:inline-flex;align-items:center;min-height:44px;padding:0 19px;border:1px solid #36caff;border-radius:12px;background:linear-gradient(110deg,#08bce9,#175be8);color:#fff;font-size:13px;font-weight:800;box-shadow:0 0 18px #087be955}
+.gx-trial:hover{filter:brightness(1.08)}
+.gx-menu{display:none;min-width:44px;min-height:44px;margin-left:auto;border:1px solid #2b5a85;border-radius:12px;background:#0b213a;color:#fff;font-size:20px;cursor:pointer}
+.gx-login-mobile{display:none!important}
+.gx-header a:focus-visible,.gx-menu:focus-visible,.gx-footer a:focus-visible{outline:3px solid #36caff;outline-offset:3px}
+
+@media(max-width:820px){
+  .gx-nav{height:68px;gap:10px;padding:0 16px}
+  .gx-brand img{width:118px}
+  .gx-menu{display:inline-flex;align-items:center;justify-content:center}
+  .gx-login{display:none}
+  .gx-trial{padding:0 12px;font-size:12px}
+  .gx-links{display:none;position:absolute;top:68px;left:0;right:0;margin:0;padding:12px 20px 20px;flex-direction:column;align-items:stretch;gap:0;background:#071a32;border-bottom:1px solid #1e4d78}
+  .gx-links.is-open{display:flex}
+  .gx-links a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid #ffffff12;font-size:15px}
+  .gx-links .gx-login-mobile{display:flex!important;justify-content:center;margin-top:12px;border:1px solid #2b5a85;border-radius:12px;font-weight:700}
+}
+@media(max-width:380px){.gx-brand img{width:104px}.gx-trial{font-size:11px;padding:0 10px}}
+
+.gx-footer{border-top:1px solid #ffffff12;background:#0b1a2d;color:#74869c;font-size:13px}
+.gx-foot{max-width:1180px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.gx-foot img{display:block;width:145px;height:auto}
+.gx-foot p{margin:10px 0 0;color:#74869c}
+.gx-foot h2{margin:0 0 8px;color:#eef5ff;font-size:13px;font-weight:800}
+.gx-foot a{display:block;padding:6px 0;color:#9db4ce;text-decoration:none}
+.gx-foot a:hover{color:#fff}
+.gx-bottom{padding:18px 24px;border-top:1px solid #ffffff10;text-align:center;font-size:12px}
+@media(max-width:720px){.gx-foot{grid-template-columns:1fr;gap:26px;padding:40px 20px}.gx-foot a{display:flex;align-items:center;min-height:44px;padding:0}}
+
+@media(prefers-reduced-motion:reduce){.gx-links a,.gx-login{transition:none}}
+.gx-center{display:grid;place-items:center;padding:24px 16px}
+body.gx-page{display:block;min-height:0;place-items:initial;padding:0}
+.gx-header,.gx-footer{text-align:left;line-height:1.5}
+.gx-header *,.gx-footer *{box-sizing:border-box}

@@ -14,15 +14,33 @@
     })();
   </script>
   <style>
-    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1a2d;color:#f7f9fc;font-family:Inter,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
-    main{max-width:520px}h1{font-size:42px;margin:0 0 12px}p{color:#9db4ce;line-height:1.6}a{display:inline-block;margin-top:12px;padding:12px 18px;border-radius:10px;background:#fff;color:#091524;text-decoration:none;font-weight:800}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1a2d;color:#f7f9fc;font-family:Inter,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}.gx-main{min-height:60vh}
+    main{max-width:520px}h1{font-size:42px;margin:0 0 12px}p{color:#9db4ce;line-height:1.6}main a{display:inline-block;margin-top:12px;padding:12px 18px;border-radius:10px;background:#fff;color:#091524;text-decoration:none;font-weight:800}
   </style>
-</head>
-<body>
-  <main>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site-chrome.css"></head>
+<body class="gx-page"><header class="gx-header"><div class="gx-nav">
+  <a class="gx-brand" href="/" aria-label="Gestix - Inicio"><img src="/gestix-logo-horizontal-blanco.png" alt="Gestix" width="323" height="54"></a>
+  <button class="gx-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="gx-links">☰</button>
+  <nav id="gx-links" class="gx-links" aria-label="Navegación principal">
+    <a href="/#funcionalidades">Funciones</a>
+    <a href="/#planes">Planes</a>
+    <a href="/#integraciones">Integraciones</a>
+    <a href="/soporte.html">Soporte</a>
+    <a href="/contacto.html">Contacto</a>
+    <a class="gx-login-mobile" href="https://app.gestix.com.ar/">Ingresar a mi cuenta</a>
+  </nav>
+  <a class="gx-login" href="https://app.gestix.com.ar/">Ingresar</a>
+  <a class="gx-trial" href="https://app.gestix.com.ar/prueba-gratis">Probar 14 días gratis</a>
+</div></header>
+  <div class="gx-main gx-center"><main>
     <h1>Esta página no existe</h1>
     <p>Puede que el enlace esté desactualizado. Volvé a Gestix e intentá nuevamente.</p>
     <a href="https://gestix.com.ar/">Ir a Gestix</a>
-  </main>
-</body>
+  </main></div>
+<footer class="gx-footer"><div class="gx-foot">
+  <div><img src="/gestix-logo-horizontal-blanco.png" alt="Gestix" width="323" height="54"><p>Tu negocio, más simple.</p><p>Gestión, ventas, stock y facturación para comercios de distintos rubros.</p></div>
+  <div><h2>Gestix</h2><a href="/#funcionalidades">Funciones</a><a href="/#integraciones">Integraciones</a><a href="/#planes">Planes</a><a href="/#preguntas">Preguntas</a></div>
+  <div><h2>Ayuda y legal</h2><a href="/contacto.html">Contacto</a><a href="/soporte.html">Soporte</a><a href="/privacidad.html">Privacidad</a><a href="https://app.gestix.com.ar/">Ingresar</a></div>
+</div><div class="gx-bottom">© 2026 Gestix · Todos los derechos reservados.</div></footer>
+<script src="/assets/site-chrome.js" defer></script></body>
 </html>
