@@ -883,6 +883,15 @@ footer { border-top: 1px solid rgba(18, 80, 131, 0.333); }
   .compare-refined tr:not(.compare-group) td.yes { color: rgb(107, 232, 188); font-size: 17px; font-weight: 900; }
   .compare-refined tr:not(.compare-group) td.no { color: rgb(145, 160, 179); font-size: 15px; }
 }
+
+/* Refuerza las señales de confianza junto al CTA principal. */
+.gestix-hero-trust { gap: 9px 10px; margin-top: 14px; color: rgb(222, 237, 252); }
+.gestix-hero-trust li { display: inline-flex; align-items: center; min-height: 38px; padding: 7px 12px; border: 1px solid rgba(70, 160, 220, 0.28); border-radius: 999px; background: rgba(10, 42, 72, 0.7); font-size: 12px; line-height: 1.25; }
+.gestix-hero-trust li span { display: inline-grid; place-items: center; width: 18px; height: 18px; margin-right: 7px; border-radius: 50%; background: rgba(25, 210, 160, 0.14); color: rgb(82, 231, 185); font-size: 11px; }
+@media (max-width: 620px) {
+  .gestix-hero-trust { gap: 8px; margin-top: 12px; }
+  .gestix-hero-trust li { min-height: 36px; padding: 7px 10px; font-size: 11px; }
+}
 </style><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Gestix","url":"https://gestix.com.ar/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Sistema de gestión para comercios con ventas, POS, stock, caja, clientes, facturación, sucursales e integraciones.","brand":{"@type":"Brand","name":"Gestix"}}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-S56KC7910G"></script><script src="/assets/analytics.js" defer></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Gestix sirve para mi rubro?","acceptedAnswer":{"@type":"Answer","text":"Gestix está pensado para comercios de distintos rubros que necesitan organizar ventas, productos, stock, caja y clientes. Las funciones disponibles dependen del plan contratado."}},{"@type":"Question","name":"¿Puedo crear mi cuenta online?","acceptedAnswer":{"@type":"Answer","text":"Sí. Podés iniciar el registro desde la web y seguir el proceso de alta online."}},{"@type":"Question","name":"¿Puedo tener varias sucursales?","acceptedAnswer":{"@type":"Answer","text":"Sí. Profesional y Premium permiten trabajar con múltiples sucursales y administrar stock y operaciones por separado."}},{"@type":"Question","name":"¿Gestix funciona con ARCA?","acceptedAnswer":{"@type":"Answer","text":"Sí. La integración de ARCA está disponible en los planes que la incluyen y permite trabajar con facturación electrónica."}},{"@type":"Question","name":"¿Puedo usar Mercado Libre?","acceptedAnswer":{"@type":"Answer","text":"Sí. La integración de Mercado Libre está disponible exclusivamente en el plan Premium."}},{"@type":"Question","name":"¿Puedo manejar ARS y USD?","acceptedAnswer":{"@type":"Answer","text":"Sí. Gestix permite trabajar con pesos argentinos y dólares manteniendo las monedas separadas."}},{"@type":"Question","name":"¿Puedo tener distintos usuarios y permisos?","acceptedAnswer":{"@type":"Answer","text":"Sí. Podés definir roles y permisos según las funciones que necesite cada usuario."}},{"@type":"Question","name":"¿Puedo cambiar de plan?","acceptedAnswer":{"@type":"Answer","text":"Sí. El plan puede escalarse cuando las necesidades de tu negocio cambien."}}]}</script><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix" width="323" height="54"></a>
@@ -911,8 +920,8 @@ footer { border-top: 1px solid rgba(18, 80, 131, 0.333); }
         <a class="gestix-hero-secondary" href="#planes">Ver planes</a>
       </div>
       <ul class="gestix-hero-trust">
-        <li><span aria-hidden="true">✓</span> Creás tu cuenta online</li>
-        <li><span aria-hidden="true">✓</span> Soporte en español</li>
+        <li><span aria-hidden="true">✓</span> 14 días para conocer Gestix</li>
+        <li><span aria-hidden="true">✓</span> Soporte en Argentina</li>
       </ul>
     </div>
     <div class="gestix-hero-media">
