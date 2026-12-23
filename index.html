@@ -892,7 +892,118 @@ footer { border-top: 1px solid rgba(18, 80, 131, 0.333); }
   .gestix-hero-trust { gap: 8px; margin-top: 12px; }
   .gestix-hero-trust li { min-height: 36px; padding: 7px 10px; font-size: 11px; }
 }
-</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Gestix","url":"https://gestix.com.ar/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Sistema de gestión para comercios con ventas, POS, stock, caja, clientes, facturación, sucursales e integraciones.","brand":{"@type":"Brand","name":"Gestix"}}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-S56KC7910G"></script><script src="/assets/analytics.js" defer></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Gestix sirve para mi rubro?","acceptedAnswer":{"@type":"Answer","text":"Gestix está pensado para comercios de distintos rubros que necesitan organizar ventas, productos, stock, caja y clientes. Las funciones disponibles dependen del plan contratado."}},{"@type":"Question","name":"¿Puedo crear mi cuenta online?","acceptedAnswer":{"@type":"Answer","text":"Sí. Podés iniciar el registro desde la web y seguir el proceso de alta online."}},{"@type":"Question","name":"¿Puedo tener varias sucursales?","acceptedAnswer":{"@type":"Answer","text":"Sí. Profesional y Premium permiten trabajar con múltiples sucursales y administrar stock y operaciones por separado."}},{"@type":"Question","name":"¿Gestix funciona con ARCA?","acceptedAnswer":{"@type":"Answer","text":"Sí. La integración de ARCA está disponible en los planes que la incluyen y permite trabajar con facturación electrónica."}},{"@type":"Question","name":"¿Puedo usar Mercado Libre?","acceptedAnswer":{"@type":"Answer","text":"Sí. La integración de Mercado Libre está disponible exclusivamente en el plan Premium."}},{"@type":"Question","name":"¿Puedo manejar ARS y USD?","acceptedAnswer":{"@type":"Answer","text":"Sí. Gestix permite trabajar con pesos argentinos y dólares manteniendo las monedas separadas."}},{"@type":"Question","name":"¿Puedo tener distintos usuarios y permisos?","acceptedAnswer":{"@type":"Answer","text":"Sí. Podés definir roles y permisos según las funciones que necesite cada usuario."}},{"@type":"Question","name":"¿Puedo cambiar de plan?","acceptedAnswer":{"@type":"Answer","text":"Sí. El plan puede escalarse cuando las necesidades de tu negocio cambien."}}]}</script><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head><body><header class="site-header">
+</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Gestix","url":"https://gestix.com.ar/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Sistema de gestión para comercios con ventas, POS, stock, caja, clientes, facturación, sucursales e integraciones.","brand":{"@type":"Brand","name":"Gestix"}}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-S56KC7910G"></script><script src="/assets/analytics.js" defer></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Gestix sirve para mi rubro?","acceptedAnswer":{"@type":"Answer","text":"Gestix está pensado para comercios de distintos rubros que necesitan organizar ventas, productos, stock, caja y clientes. Las funciones disponibles dependen del plan contratado."}},{"@type":"Question","name":"¿Puedo crear mi cuenta online?","acceptedAnswer":{"@type":"Answer","text":"Sí. Podés iniciar el registro desde la web y seguir el proceso de alta online."}},{"@type":"Question","name":"¿Puedo tener varias sucursales?","acceptedAnswer":{"@type":"Answer","text":"Sí. Profesional y Premium permiten trabajar con múltiples sucursales y administrar stock y operaciones por separado."}},{"@type":"Question","name":"¿Gestix funciona con ARCA?","acceptedAnswer":{"@type":"Answer","text":"Sí. La integración de ARCA está disponible en los planes que la incluyen y permite trabajar con facturación electrónica."}},{"@type":"Question","name":"¿Puedo usar Mercado Libre?","acceptedAnswer":{"@type":"Answer","text":"Sí. La integración de Mercado Libre está disponible exclusivamente en el plan Premium."}},{"@type":"Question","name":"¿Puedo manejar ARS y USD?","acceptedAnswer":{"@type":"Answer","text":"Sí. Gestix permite trabajar con pesos argentinos y dólares manteniendo las monedas separadas."}},{"@type":"Question","name":"¿Puedo tener distintos usuarios y permisos?","acceptedAnswer":{"@type":"Answer","text":"Sí. Podés definir roles y permisos según las funciones que necesite cada usuario."}},{"@type":"Question","name":"¿Puedo cambiar de plan?","acceptedAnswer":{"@type":"Answer","text":"Sí. El plan puede escalarse cuando las necesidades de tu negocio cambien."}}]}</script><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style id="gestix-bento-glass">
+/* Portada Gestix: la nueva propuesta empieza debajo del hero existente */
+#funcionalidades, #herramientas, #rubros, #empeza, #planes, #integraciones, #preguntas, #gestix-ia-section, .cta.wrap {
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(13, 112, 196, .14), transparent 34%),
+    radial-gradient(ellipse at 82% 42%, rgba(94, 62, 202, .12), transparent 34%),
+    radial-gradient(ellipse at 50% 100%, rgba(18, 150, 184, .09), transparent 38%),
+    rgba(4, 22, 43, .38) !important;
+}
+.gestix-html-showcase { padding-top: 44px; }
+.gestix-showcase-heading { margin-bottom: 30px; }
+.gestix-showcase-heading h2 span {
+  background: linear-gradient(90deg, #e9f7ff, #54d9ef 55%, #9baaff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.gestix-showcase-grid {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(235px, auto));
+  gap: 16px;
+}
+.gestix-showcase-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(162, 202, 243, .22);
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(22, 49, 82, .74), rgba(9, 26, 50, .74));
+  box-shadow: 12px 16px 34px rgba(0, 6, 20, .32), inset 1px 1px 1px rgba(255,255,255,.08);
+  backdrop-filter: blur(16px) saturate(135%);
+}
+.gestix-showcase-card:hover {
+  border-color: rgba(59, 216, 241, .55);
+  box-shadow: 14px 19px 40px rgba(0, 6, 20, .38), inset 1px 1px 1px rgba(255,255,255,.1);
+}
+.gestix-showcase-card:first-child { grid-column: span 7; grid-row: span 2; }
+.gestix-showcase-card:nth-child(2), .gestix-showcase-card:nth-child(3) { grid-column: span 5; }
+.gestix-showcase-card .showcase-image-screen {
+  flex: 1 1 auto;
+  min-height: 155px;
+  aspect-ratio: auto !important;
+  height: auto !important;
+  background-color: rgba(5, 17, 34, .72) !important;
+  background-size: contain !important;
+  border-bottom-color: rgba(142, 195, 241, .13);
+}
+.gestix-showcase-card:first-child .showcase-image-screen { min-height: 275px; }
+.gestix-showcase-copy { min-height: 0; padding: 18px 20px 20px; }
+.showcase-feature-icon {
+  flex-basis: 58px;
+  width: 58px;
+  height: 58px;
+  border-color: rgba(79, 215, 245, .38);
+  background: linear-gradient(145deg, rgba(30, 98, 148, .8), rgba(13, 49, 84, .82));
+  box-shadow: 6px 7px 15px rgba(0, 7, 20, .35), inset 1px 1px 2px rgba(255,255,255,.12);
+}
+.cap-grid article, .audience-html-card, .start-photo-card, .plan, .faq-grid article, .gestix-ai-box, .gestix-ai-grid div {
+  border-color: rgba(150, 196, 239, .2);
+  background: linear-gradient(145deg, rgba(20, 46, 79, .74), rgba(9, 26, 50, .72));
+  box-shadow: 10px 13px 28px rgba(0, 6, 20, .24), inset 1px 1px 1px rgba(255,255,255,.07);
+  backdrop-filter: blur(14px) saturate(130%);
+}
+.plan.featured, .plans-refined .plan-profesional {
+  border-color: rgba(73, 169, 255, .55);
+  background: linear-gradient(145deg, rgba(25, 67, 113, .83), rgba(11, 34, 66, .84));
+}
+.start-photo-primary, .mobile-cta, .btn.primary {
+  border: 1px solid rgba(118, 241, 255, .6);
+  background: linear-gradient(145deg, #2ce0ef, #1595e8);
+  color: #06172d;
+  box-shadow: 8px 9px 20px rgba(0, 7, 21, .45), inset 1px 1px 2px rgba(255,255,255,.62), inset -2px -3px 6px rgba(2,79,151,.16);
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.start-photo-primary:hover, .mobile-cta:hover, .btn.primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow: 10px 12px 24px rgba(0, 7, 21, .48), inset 1px 1px 2px rgba(255,255,255,.66);
+}
+.start-photo-secondary, .btn.ghost, .btn-outline {
+  border: 1px solid rgba(141, 185, 230, .2);
+  background: linear-gradient(145deg, rgba(19, 42, 73, .92), rgba(10, 27, 51, .92));
+  color: #e8f2ff;
+  box-shadow: 7px 8px 18px rgba(0, 7, 21, .44), -4px -4px 12px rgba(67, 112, 163, .09), inset 1px 1px 1px rgba(255,255,255,.07);
+}
+.start-photo-secondary:hover, .btn.ghost:hover, .btn-outline:hover {
+  background: linear-gradient(145deg, rgba(24, 52, 88, .96), rgba(13, 34, 62, .96));
+  border-color: rgba(79, 199, 238, .38);
+}
+.cta, .cta-section {
+  border: 1px solid rgba(120, 197, 255, .28);
+  background: radial-gradient(ellipse at 80% 10%, rgba(68, 112, 235, .38), transparent 40%), linear-gradient(145deg, rgba(20, 75, 149, .88), rgba(10, 38, 85, .9));
+  box-shadow: 12px 18px 38px rgba(0, 6, 20, .33), inset 1px 1px 1px rgba(255,255,255,.1);
+}
+@media (max-width: 720px) {
+  .gestix-showcase-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
+  .gestix-showcase-card:first-child, .gestix-showcase-card:nth-child(2), .gestix-showcase-card:nth-child(3) { grid-column: auto; grid-row: auto; }
+  .gestix-showcase-card .showcase-image-screen, .gestix-showcase-card:first-child .showcase-image-screen {
+    flex: 0 0 auto;
+    min-height: 0;
+    aspect-ratio: 3 / 2 !important;
+    height: auto !important;
+    background-size: contain !important;
+  }
+  .gestix-showcase-copy { padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gestix-showcase-card, .start-photo-primary, .start-photo-secondary, .mobile-cta, .btn { transition: none; }
+}
+
+/* La captura principal conserva el estilo actual, sin marco contenedor. */
+.gestix-hero-media { padding: 0 !important; border: 0 !important; background: transparent !important; box-shadow: none !important; backdrop-filter: none !important; }
+</style></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix" width="323" height="54"></a>
     <button class="menu" type="button" aria-label="Abrir menú" aria-expanded="false" onclick="const n=document.querySelector('.navlinks');const open=n.classList.toggle('show');this.setAttribute('aria-expanded',String(open));">☰</button>
