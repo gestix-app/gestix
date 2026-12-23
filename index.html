@@ -1035,6 +1035,25 @@ footer { border-top: 1px solid rgba(18, 80, 131, 0.333); }
 @media (prefers-reduced-motion: reduce) {
   .site-header .navbtn, .btn, .start-photo-primary, .start-photo-secondary, .mobile-cta, .gestix-hero-cta, .gestix-hero-secondary { transition: none; }
 }
+</style><style id="gestix-visible-login">
+.site-header .nav-ingresar, .site-header .nav-ingresar-mobile {
+  background: linear-gradient(145deg, #15385d, #0c2441) !important;
+  border: 1px solid rgba(83, 197, 255, .58) !important;
+  color: #f4fbff !important;
+  font-weight: 800 !important;
+  box-shadow: 5px 6px 14px rgba(0, 7, 21, .35), inset 1px 1px 2px rgba(255,255,255,.12) !important;
+  transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.site-header .nav-ingresar:hover, .site-header .nav-ingresar-mobile:hover {
+  background: linear-gradient(145deg, #1a4a77, #103055) !important;
+  border-color: rgba(111, 222, 255, .9) !important;
+  color: #ffffff !important;
+  box-shadow: 6px 7px 16px rgba(0, 7, 21, .4), inset 1px 1px 2px rgba(255,255,255,.17) !important;
+  transform: translateY(-1px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header .nav-ingresar, .site-header .nav-ingresar-mobile { transition: none; }
+}
 </style></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix" width="323" height="54"></a>
