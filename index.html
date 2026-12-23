@@ -1003,6 +1003,38 @@ footer { border-top: 1px solid rgba(18, 80, 131, 0.333); }
 
 /* La captura principal conserva el estilo actual, sin marco contenedor. */
 .gestix-hero-media { padding: 0 !important; border: 0 !important; background: transparent !important; box-shadow: none !important; backdrop-filter: none !important; }
+</style><style id="gestix-neumorphic-buttons">
+/* Unifica el estilo neumórfico en los botones fuera del hero. */
+.site-header .navbtn, .btn.primary, .btn.green, .start-photo-primary, .mobile-cta {
+  border: 1px solid rgba(118, 241, 255, .6) !important;
+  background: linear-gradient(145deg, #2ce0ef, #1595e8) !important;
+  color: #06172d !important;
+  box-shadow: 8px 9px 20px rgba(0, 7, 21, .45), inset 1px 1px 2px rgba(255,255,255,.62), inset -2px -3px 6px rgba(2,79,151,.16) !important;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.btn.ghost, .btn-outline, .start-photo-secondary {
+  border: 1px solid rgba(141, 185, 230, .2) !important;
+  background: linear-gradient(145deg, rgba(19, 42, 73, .92), rgba(10, 27, 51, .92)) !important;
+  color: #e8f2ff !important;
+  box-shadow: 7px 8px 18px rgba(0, 7, 21, .44), -4px -4px 12px rgba(67, 112, 163, .09), inset 1px 1px 1px rgba(255,255,255,.07) !important;
+}
+.site-header .navbtn:hover, .btn.primary:hover, .btn.green:hover, .start-photo-primary:hover, .mobile-cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow: 10px 12px 24px rgba(0, 7, 21, .48), inset 1px 1px 2px rgba(255,255,255,.66) !important;
+}
+.btn.ghost:hover, .btn-outline:hover, .start-photo-secondary:hover {
+  transform: translateY(-2px);
+  border-color: rgba(79, 199, 238, .38) !important;
+  background: linear-gradient(145deg, rgba(24, 52, 88, .96), rgba(13, 34, 62, .96)) !important;
+}
+.btn:active, .site-header .navbtn:active, .start-photo-primary:active, .start-photo-secondary:active {
+  transform: translateY(1px) scale(.99);
+  box-shadow: inset 2px 3px 7px rgba(0, 7, 21, .28), inset -1px -1px 2px rgba(255,255,255,.08) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header .navbtn, .btn, .start-photo-primary, .start-photo-secondary, .mobile-cta { transition: none; }
+}
 </style></head><body><header class="site-header">
   <div class="wrap nav">
     <a class="brand-link" href="#inicio" aria-label="Gestix - Inicio"><img class="logo" src="/gestix-logo-horizontal-blanco.png" alt="Gestix" width="323" height="54"></a>
